@@ -1,5 +1,23 @@
 [
     {
+        "slug":  "ai-logo-design-for-small-business",
+        "title":  "AI Logo Design for Small Business: Pros, Cons and a Smart Workflow",
+        "description":  "AI logo design for small business is quick for ideas, but weak on originality, vector files and ownership. Here’s how to use AI tools wisely for your brand.",
+        "category":  "Branding \u0026 Design",
+        "date":  "2026-12-09",
+        "readMins":  5,
+        "url":  "blog/ai-logo-design-for-small-business.html"
+    },
+    {
+        "slug":  "ai-agent-guardrails-for-small-business",
+        "title":  "AI Agent Guardrails for Small Business: A Practical Setup Guide",
+        "description":  "AI agent guardrails for small business keep AI tools safe and useful. Learn how to limit access, require approvals, cap volume and review every action.",
+        "category":  "AI Automation",
+        "date":  "2026-11-27",
+        "readMins":  5,
+        "url":  "blog/ai-agent-guardrails-for-small-business.html"
+    },
+    {
         "slug":  "ai-chatbot-for-ecommerce-stores",
         "title":  "AI Chatbot for E-commerce Stores: A Holiday-Ready Setup Guide",
         "description":  "An AI chatbot for e-commerce stores answers shipping, sizing and order questions 24/7. Here’s how to set one up before your busiest shopping days arrive.",
