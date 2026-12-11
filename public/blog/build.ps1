@@ -1,4 +1,4 @@
-# Texas WebCoders blog builder.
+﻿# Texas WebCoders blog builder.
 # Reads blog/posts/*.json and writes:
 #   blog/<slug>.html (article pages), blog.html (listing), blog/posts.json (index),
 #   the "latest posts" block in index.html, sitemap.xml and feed.xml.
@@ -49,12 +49,13 @@ function SvcLinks($p) {
     'roof' = @('ai-receptionist-roofing-texas', 'AI receptionist for roofing companies'); 'pest' = @('ai-receptionist-pest-control-texas', 'AI receptionist for pest control') }
   foreach ($k in $ind.Keys) { if ($t.Contains($k)) { $l[$ind[$k][0]] = $ind[$k][1] } }
   if ($p.slug -match '^ai-receptionist-.+-tx$') { $l['ai-receptionist-texas'] = 'AI receptionist in Texas' }
+  foreach ($c in @('Dallas','Houston','Austin')) { if ($t -match $c.ToLower()) { $l["mobile-app-development-$($c.ToLower())"] = "Mobile app development in $c" } }
+  if ($t -match 'tyler') { $l['web-design-tyler-tx'] = 'Web design in Tyler, TX' }
   if ($t -match 'receptionist|answering|missed call|missed-call|appointment|phone') { $l['ai-receptionist'] = 'AI receptionist service' }
   if ($t -match 'voice agent|voice-agent|calling') { $l['ai-calling-agent-texas'] = 'AI calling agents' }
   if ($t -match 'chatbot|live chat|live-chat') { $l['ai-chatbot-texas'] = 'AI chatbot development' }
   if ($t -match 'automat|lead') { $l['ai-automation-texas'] = 'AI automation services' }
   if ($t -match 'website|web design|web-design|load') { $l['web-design-texas'] = 'Website design in Texas' }
-  if ($t -match 'tyler') { $l['web-design-tyler-tx'] = 'Web design in Tyler, TX' }
   if ($t -match 'seo|search|agenc') { $l['ai-search-optimization-texas'] = 'AI search optimization (AEO and GEO)' }
   if ($t -match 'agenc') { $l['blog/best-ai-agencies-in-usa'] = 'Best AI agencies in the USA' }
   if ($t -match 'crm') { $l['custom-crm-development-texas'] = 'Custom CRM development' }
@@ -63,7 +64,7 @@ function SvcLinks($p) {
   if (-not $l.Count) { $l['services'] = 'All our services' }
   $a = @($l.Keys | Select-Object -First 3 | ForEach-Object { "<a href=`"$_.html`">$(& $H $l[$_])</a>" })
   $cs = if ($t -match 'shopify|e-commerce|ecommerce|online store|website|web design|web-design') { @('case-study-shopify-website-rebuild', 'how we rebuilt a 30-year-old website on Shopify') }
-        elseif ($t -match 'crm|payroll') { @('case-study-crm-payroll-automation', 'custom CRM and payroll automation') }
+        elseif ($t -match 'crm|payroll|custom software|invoic|bookkeep') { @('case-study-crm-payroll-automation', 'custom CRM and payroll automation') }
         elseif ($t -match 'lead|automat|receptionist|calling|voice|chatbot|missed') { @('case-study-ai-lead-management', 'AI agents that handle leads and calls') }
         else { $null }
   $csHtml = if ($cs) { " Case study: <a href=`"$($cs[0]).html`">$($cs[1])</a>." } else { '' }
