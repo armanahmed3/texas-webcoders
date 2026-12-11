@@ -1,5 +1,23 @@
 [
     {
+        "slug":  "ai-receptionist-vs-hiring-a-receptionist",
+        "title":  "AI Receptionist vs Hiring a Receptionist: How to Choose",
+        "description":  "AI receptionist vs hiring a receptionist: compare coverage, real costs and strengths, plus the hybrid setup many small businesses use. A plain-English guide.",
+        "category":  "AI Receptionist",
+        "date":  "2026-12-12",
+        "readMins":  5,
+        "url":  "blog/ai-receptionist-vs-hiring-a-receptionist.html"
+    },
+    {
+        "slug":  "cybersecurity-tips-against-ai-threats-for-small-business",
+        "title":  "Cybersecurity Tips Against AI Threats for Small Business",
+        "description":  "Cybersecurity tips against AI threats for small business: verify requests, lock down logins and train staff to spot AI-made scams and cloned voices.",
+        "category":  "AI Automation",
+        "date":  "2026-12-10",
+        "readMins":  5,
+        "url":  "blog/cybersecurity-tips-against-ai-threats-for-small-business.html"
+    },
+    {
         "slug":  "ai-use-policy-for-small-business",
         "title":  "AI Use Policy for Small Business: How to Write One Your Team Follows",
         "description":  "An AI use policy for small business sets clear rules for which AI tools staff can use, what data stays out, and who reviews the work. Here is how to write one.",
