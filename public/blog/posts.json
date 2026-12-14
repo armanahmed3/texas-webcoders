@@ -1,5 +1,32 @@
 [
     {
+        "slug":  "how-to-train-an-ai-chatbot-on-your-business-data",
+        "title":  "How to Train an AI Chatbot on Your Business Data",
+        "description":  "Learn how to train an AI chatbot on your business data: collect real customer questions, clean your info, keep private data out, set rules and test it.",
+        "category":  "AI Chatbots",
+        "date":  "2026-12-14",
+        "readMins":  5,
+        "url":  "blog/how-to-train-an-ai-chatbot-on-your-business-data.html"
+    },
+    {
+        "slug":  "how-to-get-your-business-recommended-by-chatgpt",
+        "title":  "How to Get Your Business Recommended by ChatGPT and Google AI",
+        "description":  "How to get your business recommended by ChatGPT, Google AI Mode and other AI assistants: website answers, Google profile, listings, reviews and schema.",
+        "category":  "SEO \u0026 Marketing",
+        "date":  "2026-12-14",
+        "readMins":  4,
+        "url":  "blog/how-to-get-your-business-recommended-by-chatgpt.html"
+    },
+    {
+        "slug":  "ai-shopping-agents-how-to-get-your-online-store-ready",
+        "title":  "AI Shopping Agents: How to Get Your Online Store Ready",
+        "description":  "What AI shopping agents are, how they pick products, and seven practical steps to get your online store ready, from product data and schema to checkout.",
+        "category":  "Websites",
+        "date":  "2026-12-14",
+        "readMins":  4,
+        "url":  "blog/ai-shopping-agents-how-to-get-your-online-store-ready.html"
+    },
+    {
         "slug":  "how-much-does-it-cost-to-build-an-app-for-a-small-business",
         "title":  "How Much Does It Cost to Build an App for a Small Business?",
         "description":  "What it costs to build a mobile app for a small business, what drives the price, the ongoing costs people forget, and how to keep your app budget under control.",
