@@ -1,5 +1,14 @@
 [
     {
+        "slug":  "ai-voice-agent-vs-ivr-phone-menu",
+        "title":  "AI Voice Agent vs IVR Phone Menu: Which Should Your Business Use?",
+        "description":  "AI voice agent vs IVR phone menu: compare caller experience, after-hours coverage, setup and cost, and learn when a menu still fits and how to switch safely.",
+        "category":  "AI Receptionist",
+        "date":  "2026-12-16",
+        "readMins":  5,
+        "url":  "blog/ai-voice-agent-vs-ivr-phone-menu.html"
+    },
+    {
         "slug":  "how-to-train-an-ai-chatbot-on-your-business-data",
         "title":  "How to Train an AI Chatbot on Your Business Data",
         "description":  "Learn how to train an AI chatbot on your business data: collect real customer questions, clean your info, keep private data out, set rules and test it.",
