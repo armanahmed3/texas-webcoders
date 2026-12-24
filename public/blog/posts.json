@@ -1,5 +1,23 @@
 [
     {
+        "slug":  "ai-call-answering-vs-voicemail",
+        "title":  "AI Call Answering vs Voicemail: Which Should Pick Up Your Calls?",
+        "description":  "AI call answering vs voicemail: see what each does with a missed call, when voicemail is good enough, and how to test AI answering on your own phone line.",
+        "category":  "AI Receptionist",
+        "date":  "2026-12-25",
+        "readMins":  5,
+        "url":  "blog/ai-call-answering-vs-voicemail.html"
+    },
+    {
+        "slug":  "mobile-app-vs-mobile-website-for-small-business",
+        "title":  "Mobile App vs Mobile Website for Small Business: Which to Build",
+        "description":  "Mobile app vs mobile website for small business: compare reach, cost, upkeep and features, and use a simple test to decide which one to build first.",
+        "category":  "Mobile Apps",
+        "date":  "2026-12-23",
+        "readMins":  5,
+        "url":  "blog/mobile-app-vs-mobile-website-for-small-business.html"
+    },
+    {
         "slug":  "what-is-workflow-automation",
         "title":  "What Is Workflow Automation? A Plain-English Guide With Examples",
         "description":  "What is workflow automation? A plain-English guide to triggers, rules and actions, where AI fits in, and how to map your first workflow on a single page.",
